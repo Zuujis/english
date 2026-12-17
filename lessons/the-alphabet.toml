@@ -1,0 +1,108 @@
+title = "The alphabet"
+summary = "26 letters, big and small, vowels and consonants."
+order = 1
+stage = "Start here"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: English alphabet"
+url = "https://en.wikipedia.org/wiki/English_alphabet"
+
+[[step]]
+title = "26 letters"
+text = "English is written with 26 letters, from A to Z. This set of letters is the alphabet."
+
+[step.check]
+kind = "order"
+prompt = "Put these letters in alphabet order."
+items = ["A", "B", "C", "D", "E"]
+why = "The alphabet starts A, B, C, D, E."
+
+[[step]]
+title = "Big and small"
+text = "Every letter has a big form and a small form. The big ones are capital letters, or uppercase: A, B, C. The small ones are lowercase: a, b, c."
+
+[step.check]
+prompt = "Which is the lowercase form of G?"
+answer = "g"
+wrong = ["G", "q", "j"]
+why = "Lowercase g is the small form of capital G."
+
+[[step]]
+title = "Vowels"
+text = "Five letters are vowels: A, E, I, O and U. The other letters are consonants. W and Y can work either way, as a vowel or a consonant."
+
+[step.check]
+prompt = "Which of these is a vowel?"
+answer = "O"
+wrong = ["B", "T", "K"]
+why = "The vowels are A, E, I, O and U."
+
+[[step]]
+kind = "example"
+title = "Where's the name from?"
+text = "The word alphabet comes from alpha and beta, the names of the first two letters of the Greek alphabet."
+
+[[step]]
+kind = "fact"
+title = "Counting them"
+text = "There are 5 vowel letters, 19 consonant letters, and 2 letters, W and Y, that can be either. 5 + 19 + 2 = 26."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "How many letters are in the English alphabet?"
+answer = "26"
+wrong = ["24", "25", "28"]
+why = "The English alphabet has 26 letters."
+
+[[practice.question]]
+kind = "type"
+prompt = "What letter comes after M?"
+answer = "N"
+accept = ["n"]
+why = "... L, M, N, O ..."
+
+[[practice.question]]
+kind = "type"
+prompt = "What is the last letter of the alphabet?"
+answer = "Z"
+accept = ["z"]
+why = "The alphabet goes from A to Z."
+
+[[practice.question]]
+prompt = "Which of these is a consonant?"
+answer = "S"
+wrong = ["A", "E", "U"]
+why = "A, E and U are vowels. S is a consonant."
+
+[[practice.question]]
+prompt = "Which of these is a capital letter?"
+answer = "R"
+wrong = ["r", "m", "e"]
+why = "R is the uppercase form; r is lowercase."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these letters in alphabet order."
+items = ["P", "Q", "R", "S", "T"]
+why = "... P, Q, R, S, T ..."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these letters in alphabet order."
+items = ["C", "F", "J", "M", "X"]
+why = "C comes first and X comes last of these."
+
+[[practice.question]]
+prompt = "Which two letters can be a vowel or a consonant?"
+answer = "W and Y"
+wrong = ["A and E", "B and C", "X and Z"]
+why = "W and Y can work either way."
+
+[[practice.question]]
+prompt = "How many vowel letters are there?"
+answer = "5"
+wrong = ["3", "7", "10"]
+why = "A, E, I, O and U."

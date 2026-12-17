@@ -1,0 +1,121 @@
+title = "Nouns and verbs"
+summary = "Naming words and doing words."
+order = 3
+stage = "Next step"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Noun"
+url = "https://en.wikipedia.org/wiki/Noun"
+
+[[source]]
+title = "Cambridge Dictionary: Verbs"
+url = "https://dictionary.cambridge.org/grammar/british-grammar/verbs"
+
+[[source]]
+title = "Cambridge Dictionary: Punctuation"
+url = "https://dictionary.cambridge.org/grammar/british-grammar/punctuation"
+
+[[step]]
+title = "Nouns name things"
+text = "A noun is a word that names something: a living thing like a dog, a place like a park, or an idea like happiness."
+
+[step.check]
+prompt = "Which word is a noun?"
+answer = "apple"
+wrong = ["jump", "quickly", "sing"]
+why = "Apple names a thing, so it is a noun."
+
+[[step]]
+title = "Verbs are doing words"
+text = "A verb tells you about an action, an event or a state. Run, eat and sleep are verbs. So is be: I am happy."
+
+[step.check]
+prompt = "Which word is a verb?"
+answer = "swim"
+wrong = ["table", "tree", "Lucy"]
+why = "Swim is an action, so it is a verb."
+
+[[step]]
+kind = "example"
+title = "Find them in a sentence"
+text = "The dog runs. Dog is the noun: it names the animal. Runs is the verb: it tells what the dog does."
+
+[step.check]
+prompt = "Birds sing. Which word is the verb?"
+answer = "sing"
+wrong = ["Birds"]
+why = "Sing tells what the birds do."
+
+[[step]]
+title = "Names are nouns too"
+text = "The name of one person or place is a proper noun, like Sam or London. A proper noun starts with a capital letter."
+
+[step.check]
+prompt = "Which of these is a proper noun?"
+answer = "Paris"
+wrong = ["city", "big", "walk"]
+why = "Paris is the name of one place, so it is a proper noun with a capital P."
+
+[[step]]
+kind = "fact"
+title = "The biggest group"
+text = "Nouns, verbs, adjectives and adverbs are the four main kinds of word. There are more nouns than any other kind."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "Which word is a noun?"
+answer = "chair"
+wrong = ["sit", "read", "slowly"]
+why = "Chair names a thing."
+
+[[practice.question]]
+prompt = "Which word is a verb?"
+answer = "jump"
+wrong = ["ball", "garden", "Mia"]
+why = "Jump is an action."
+
+[[practice.question]]
+prompt = "The cat sleeps. Which word is the noun?"
+answer = "cat"
+wrong = ["sleeps", "The"]
+why = "Cat names the animal."
+
+[[practice.question]]
+prompt = "Tom kicks the ball. Which word is the verb?"
+answer = "kicks"
+wrong = ["Tom", "ball", "the"]
+why = "Kicks is what Tom does."
+
+[[practice.question]]
+prompt = "Which of these is a proper noun?"
+answer = "Africa"
+wrong = ["river", "country", "swim"]
+why = "Africa is the name of one place."
+
+[[practice.question]]
+prompt = "Which word is a noun?"
+answer = "friend"
+wrong = ["laugh", "go", "eat"]
+why = "Friend names a person."
+
+[[practice.question]]
+prompt = "Which word is a verb?"
+answer = "write"
+wrong = ["pencil", "paper", "desk"]
+why = "Write is an action. Pencil, paper and desk are nouns."
+
+[[practice.question]]
+prompt = "Which kind of word is there the most of?"
+answer = "Nouns"
+wrong = ["Verbs", "Adverbs", "Adjectives"]
+why = "Nouns are the largest group of words."
+
+[[practice.question]]
+kind = "type"
+prompt = "A word that names a person, place or thing is a ..."
+answer = "noun"
+accept = ["a noun"]
+why = "Nouns are naming words."

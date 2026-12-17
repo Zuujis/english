@@ -1,0 +1,110 @@
+title = "Writing a sentence"
+summary = "Start with a capital letter, end with a period or a question mark."
+order = 2
+stage = "Next step"
+checked = "2026-12-17"
+
+[[source]]
+title = "Cambridge Dictionary: Punctuation"
+url = "https://dictionary.cambridge.org/grammar/british-grammar/punctuation"
+
+[[source]]
+title = "Wikipedia: Full stop"
+url = "https://en.wikipedia.org/wiki/Full_stop"
+
+[[step]]
+title = "Start with a capital"
+text = "A sentence begins with a capital letter. We went to the park. The capital W shows where the sentence starts."
+
+[step.check]
+prompt = "Which sentence starts the right way?"
+answer = "The cat is asleep."
+wrong = ["the cat is asleep.", "tHe cat is asleep."]
+why = "A sentence begins with a capital letter."
+
+[[step]]
+title = "End with a period"
+text = "A period (.) marks the end of a sentence. In British English it is called a full stop."
+
+[step.check]
+prompt = "Which mark ends this sentence? I like apples"
+answer = "."
+wrong = ["?", ",", "-"]
+why = "This sentence tells us something, so it ends with a period."
+
+[[step]]
+title = "Asking a question"
+text = "A question ends with a question mark (?) instead. When you use a question mark, you do not also use a period. Where is my hat?"
+
+[step.check]
+prompt = "Which mark ends this sentence? Do you like apples"
+answer = "?"
+wrong = [".", ",", "!"]
+why = "It asks something, so it ends with a question mark."
+
+[[step]]
+kind = "example"
+title = "Names get capitals too"
+text = "Names of people and places start with a capital letter anywhere in a sentence. So do days of the week and months. On Monday, Sam flew to New Zealand."
+
+[step.check]
+prompt = "Which word needs a capital letter? we met on friday."
+answer = "we and friday"
+wrong = ["only met", "only on", "none of them"]
+why = "We starts the sentence, and Friday is a day of the week."
+
+[[step]]
+kind = "fact"
+title = "Showing feeling"
+text = "An exclamation mark (!) can end a sentence that shows strong feeling, in informal writing. Oh no!"
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "What does every sentence begin with?"
+answer = "A capital letter"
+wrong = ["A period", "A question mark", "A small letter"]
+why = "Capital letters mark the beginning of a sentence."
+
+[[practice.question]]
+prompt = "Which mark ends this sentence? What time is it"
+answer = "?"
+wrong = [".", "!", ","]
+why = "It is a question, so it ends with a question mark."
+
+[[practice.question]]
+prompt = "Which mark ends this sentence? The sun is hot"
+answer = "."
+wrong = ["?", ",", "-"]
+why = "It tells us something, so it ends with a period."
+
+[[practice.question]]
+prompt = "Which is written correctly?"
+answer = "I live in Paris."
+wrong = ["i live in paris.", "I live in paris", "i live in Paris?"]
+why = "Capital at the start, capital for the place name, and a period at the end."
+
+[[practice.question]]
+kind = "type"
+prompt = "In British English, a period is called a full ..."
+answer = "stop"
+why = "The period is called a full stop in British English."
+
+[[practice.question]]
+prompt = "Which of these always starts with a capital letter?"
+answer = "Tuesday"
+wrong = ["table", "happy", "run"]
+why = "Days of the week start with a capital letter."
+
+[[practice.question]]
+prompt = "Which mark shows strong feeling?"
+answer = "!"
+wrong = [".", ",", "?"]
+why = "An exclamation mark shows strong feeling."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put the words in order to make a question."
+items = ["Where", "is", "the", "dog?"]
+why = "Where is the dog? It starts with a capital and ends with a question mark."
